@@ -1,0 +1,20 @@
+# Core Libraries
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Database Connectivity
+sqlalchemy
+pymysql
+mysql-connector-python
+
+# Notebook Environment
+jupyter
+notebook
+
+# Utilities
+openpyxl
